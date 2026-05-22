@@ -3,7 +3,7 @@
  * Foraxx Palette Utility
  *
  * ForaxxPalette.js
- * Copyright (C) 2024, Paul Hancock
+ * Copyright (C) 2026, Paul Hancock, Evan Gomolin
  *
  * This script provides an environment within which to create a Foraxx Palette
  * image. The script expects stretched starless images along with stretched
@@ -32,6 +32,7 @@
  * 1.01    2023-01-14 Hopefully fixed the web host bugs.
  * 1.15    2023-08-19 PI 1.8.9-2 ready.
  * 1.16    2024-12-23 PI 1.9 ready.
+ * 1.17    2026-05-22 PI 1.9.4 ready (V8 engine).
 
  ****************************************************************************
      * V8 engine.
@@ -45,10 +46,10 @@
 
 #feature-info  This script provides an environment within which to create a Foraxx Palette \
 image. The script expects stretched starless SHO images along with stretched images of the stars.<br/>\
-Copyright &copy; 2024 Paul Hancock.
+Copyright &copy; 2026 Paul Hancock, Evan Gomolin.
 
 #define TITLE "Foraxx Palette Utility"
-#define VERSION "1.16"
+#define VERSION "1.17"
 #define BUILD "202605221502"
 
 // Removed deprecated includes:
